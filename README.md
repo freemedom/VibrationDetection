@@ -3,7 +3,7 @@
 这是一个Android应用，用于监控系统中相机的使用情况。当任何应用启动相机时，手机会震动三下进行提醒。
 
 # logcat显示Ignoring incoming vibration because camera is being used.
-由于这个问题，当相机使用时，无法使用振动功能。
+由于这个问题，当相机使用时，无法使用振动功能。这个app从根本上不能用了。。。
 感觉像是vivo特色？
 
 ## 功能特点
